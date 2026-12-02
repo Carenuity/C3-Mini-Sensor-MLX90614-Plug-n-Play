@@ -63,7 +63,7 @@ MLX90614 adapter with a C3 Mini and a 0.96" OLED showing Ambient Temperature and
 - Smart home and IoT nodes
 
 # Melexis Support Files 
-[Melexis MLX90614 Datasheet](hfile:///C:/Users/Sheila/Downloads/MLX90614-Datasheet-Melexis%20(1).pdf)
+[Melexis MLX90614 Datasheet](https://www.melexis.com/en/documents/documentation/datasheets/datasheet-mlx90614)
 
 # License 
 [MIT License](./LICENSE)
