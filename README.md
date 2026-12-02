@@ -55,6 +55,8 @@ This PCB carries an MLX90614 sensor module and plugs directly into the Carenuity
 MLX90614 adapter with a C3 Mini and a 0.96" OLED showing Ambient Temperature and  Object Temperature. 
  ![MLX90614 adapter with a C3 Mini and a 0.96" OLED showing Object Temperature and  Ambient Temperature.](./MLX90614%20C3%20Mini%20OLED%20Display%20Example.jpeg)
 
+ [Get MLX90614 Adapter, C3-Mini & OLED example code here](https://github.com/Chumba4209/MLX90614/blob/main/src/main.cpp)
+
 # Applications 
 - Non-contact temperature measurement
 - Contactless thermometer projects
